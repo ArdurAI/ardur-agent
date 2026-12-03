@@ -13,7 +13,7 @@
 # binary, so the runtime image does not need curl/wget/shell packages.
 # ARD-303: Docker build is validated in CI with a /healthz smoke test.
 
-FROM rust:1.98.1-slim@sha256:ce84a5edd80c5f91e05c5533b1e53eb1da54028f33734dc06aa6b49fa190462d AS builder
+FROM rust:1.100.0-slim@sha256:24516ae4487ab804e3db145c93f7240e58e225587ab9b7c62ea31a218727bf67 AS builder
 
 # pkg-config + libssl-dev cover openssl-sys transitive dependencies. g++ provides
 # libstdc++ for native ML/search dependencies at the final link step.
